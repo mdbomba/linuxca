@@ -105,7 +105,7 @@ cat > "$CNF" <<EOF
 authorityKeyIdentifier = keyid,issuer
 basicConstraints = CA:FALSE
 keyUsage = critical, digitalSignature, keyEncipherment
-extendedKeyUsage = serverAuth
+extendedKeyUsage = serverAuth, clientAuth
 subjectAltName = ${SAN_ENTRIES}
 EOF
 

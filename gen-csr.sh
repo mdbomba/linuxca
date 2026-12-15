@@ -82,7 +82,7 @@ CN = $CN
 [v3_req]
 basicConstraints = CA:FALSE
 keyUsage = critical, digitalSignature, keyEncipherment
-extendedKeyUsage = serverAuth
+extendedKeyUsage = serverAuth, clientAuth
 subjectAltName = $SAN_VALUE
 EOF
 
